@@ -1,0 +1,70 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+
+# ==========================
+# Virtual Environment
+# ==========================
+.venv/
+venv/
+env/
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Streamlit
+# ==========================
+.streamlit/
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# YOLO Training
+# ==========================
+runs/
+
+# ==========================
+# Dataset
+# ==========================
+data/raw/traffic_incidents_dataset.csv
+
+# ==========================
+# Input Images
+# ==========================
+data/ai_images/images/*
+!data/ai_images/images/.gitkeep
+
+# ==========================
+# Input Videos
+# ==========================
+data/ai_images/videos/*
+!data/ai_images/videos/.gitkeep
+
+# ==========================
+# Generated Outputs
+# ==========================
+outputs/detections/*
+!outputs/detections/.gitkeep
+
+outputs/figures/*
+!outputs/figures/.gitkeep
+
+outputs/reports/*
+!outputs/reports/.gitkeep
+
+# ==========================
+# Operating System
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
